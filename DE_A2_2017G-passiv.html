@@ -594,6 +594,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -641,7 +644,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="section active" id="sec0">
         <div class="sec-inner">
             <div class="sec-title">📖 Entdecke das Passiv</div>
-            <div class="intro-box">
+            <div class="intro-box fb-entdeck-sticky">
                 <p>Vergleiche diese Sätze und achte auf die <span class="hl">markierten Teile</span>:</p>
                 <p>1. Ich koche das Wasser. → Das Wasser <span class="hl">wird</span> (von mir) <span class="hl">gekocht</span>.</p>
                 <p>2. Der Koch serviert die Vorspeise. → Die Vorspeise <span class="hl">wird</span> in fünf Minuten <span class="hl">serviert</span>.</p>

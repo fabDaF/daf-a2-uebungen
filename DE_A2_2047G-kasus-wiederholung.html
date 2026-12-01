@@ -593,6 +593,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -644,7 +647,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <div style="padding: 28px 30px;">
             <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJSZWlzZS1QYW5vcmFtYTogZWluIEtvZmZlciBzdGVodCBhbSBXZWcsIGRlciBzaWNoIMO8YmVyIGRpZSBIw7xnZWwgenVyIGF1ZmdlaGVuZGVuIFNvbm5lIHdpbmRldCI+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI0VFRURGRSIvPgo8Y2lyY2xlIGN4PSI5NjAiIGN5PSI1OCIgcj0iMjYiIGZpbGw9IiNmM2M0NmEiLz4KPGNpcmNsZSBjeD0iOTYwIiBjeT0iNTgiIHI9IjM3IiBmaWxsPSJub25lIiBzdHJva2U9IiNmM2M0NmEiIHN0cm9rZS13aWR0aD0iMiIgb3BhY2l0eT0iMC40Ii8+CjxwYXRoIGQ9Ik0wLDEyMCBMMTkwLDkwIEwzODAsMTIwIFoiIGZpbGw9IiNDRUNCRjYiLz4KPHBhdGggZD0iTTY0MCwxMjAgTDgyMCw4NiBMMTAxMCwxMjAgWiIgZmlsbD0iI0NFQ0JGNiIvPgo8cGF0aCBkPSJNMCwxNTAgQzE1MCwxNTAgMjMwLDE0MCAzNjAsMTQwIEM1MjAsMTQwIDU4MCwxMjIgNzIwLDExOCBDODYwLDExNCA5MjAsMTA0IDEwNTAsMTAyIEMxMTIwLDEwMSAxMTcwLDEwMiAxMjAwLDEwMiBWMjAwIEgwIFoiIGZpbGw9IiM3Rjc3REQiLz4KPHBhdGggZD0iTTAsMTUwIEMxNTAsMTUwIDIzMCwxNDAgMzYwLDE0MCBDNTIwLDE0MCA1ODAsMTIyIDcyMCwxMTggQzg2MCwxMTQgOTIwLDEwNCAxMDUwLDEwMiBDMTEyMCwxMDEgMTE3MCwxMDIgMTIwMCwxMDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0VFRURGRSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjEyIDEwIiBvcGFjaXR5PSIwLjc1Ii8+CjxyZWN0IHg9IjI1MCIgeT0iMTIyIiB3aWR0aD0iNjYiIGhlaWdodD0iNDQiIHJ4PSI2IiBmaWxsPSIjM0MzNDg5Ii8+CjxyZWN0IHg9IjI3NCIgeT0iMTEyIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iNCIvPgo8bGluZSB4MT0iMjUwIiB5MT0iMTQwIiB4Mj0iMzE2IiB5Mj0iMTQwIiBzdHJva2U9IiM1MzRBQjciIHN0cm9rZS13aWR0aD0iNCIvPgo8cGF0aCBkPSJNMCwxNTAgQzE3MCwxMzAgMzMwLDE2NiA1MjAsMTQ4IEM3MDAsMTMwIDg4MCwxNjYgMTA1MCwxNTAgQzExMTAsMTQ0IDExNzAsMTUwIDEyMDAsMTQ2IFYyMDAgSDAgWiIgZmlsbD0iIzNDMzQ4OSIvPgo8cGF0aCBkPSJNMCwxNzggQzIwMCwxNjQgNDIwLDE5MCA2NDAsMTc2IEM4NjAsMTY0IDEwNDAsMTg4IDEyMDAsMTc2IFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPgo8L3N2Zz4K" alt="Reise-Panorama: ein Koffer steht am Weg, der sich über die Hügel zur aufgehenden Sonne windet">
 
-            <div class="intro-box">
+            <div class="intro-box fb-entdeck-sticky">
                 <p><strong>Lies diese Sätze genau. Achte auf die fett markierten Wörter:</strong></p>
                 <p>1. <span class="hl">Der Mann</span> schreibt <span class="hl">einen Brief</span>.</p>
                 <p>2. Ich gebe <span class="hl">dem Kind</span> <span class="hl">ein Geschenk</span>.</p>

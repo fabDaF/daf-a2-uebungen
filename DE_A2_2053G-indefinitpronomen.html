@@ -570,6 +570,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -619,7 +622,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFaW5lIGxhbmdlIFJlaWhlIGdsZWljaGVyIFdlbGxlbmvDpG1tZSDigJQgZ2VuYXUgZWluZXIgbGV1Y2h0ZXQgZ29sZGVuLCBkZXIgZWluZSB1bnRlciB2aWVsZW4iPjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI0VFRURGRSIvPjxwYXRoIGQ9Ik0wLDEzMCBDMjAwLDExOCA0MDAsMTM0IDYwMCwxMjQgQzgwMCwxMTQgMTAwMCwxMzIgMTIwMCwxMjIgVjIwMCBIMCBaIiBmaWxsPSIjN0Y3N0REIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjYyMTVDIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggZD0iTTIxMCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTI5MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTM3MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTQ1MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTUzMCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTY5MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTc3MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTg1MCwxMTggcTIyLC0yNCA0NCwwIi8+PHBhdGggZD0iTTkzMCwxMTggcTIyLC0yNCA0NCwwIi8+PC9nPjxwYXRoIGQ9Ik02MTAsMTE4IHEyMiwtMzAgNDQsMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjNjNDZhIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjYzMiIgY3k9IjkyIiByPSI0IiBmaWxsPSIjZjNjNDZhIi8+PHBhdGggZD0iTTAsMTUyIEMxNzAsMTM4IDM0MCwxNjYgNTQwLDE1MiBDNzIwLDE0MCA5MDAsMTY2IDEwNTAsMTUyIEMxMTEwLDE0NiAxMTcwLDE1MiAxMjAwLDE0OCBWMjAwIEgwIFoiIGZpbGw9IiMzQzM0ODkiLz48cGF0aCBkPSJNMCwxODAgQzIwMCwxNjYgNDIwLDE5MiA2NDAsMTc4IEM4NjAsMTY2IDEwNDAsMTkwIDEyMDAsMTc4IFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPjwvc3ZnPg==" alt="Eine lange Reihe gleicher Wellenkämme über violetten Wellen — genau einer leuchtet golden, der eine unter vielen">
         <div class="sec-inner">
             <div class="sec-title">🔍 Entdecke Indefinitpronomen</div>
-            <div class="intro-box">
+            <div class="intro-box fb-entdeck-sticky">
                 <p>Lies diese Sätze und achte auf die <span class="hl">markierten Wörter</span>:</p>
                 <p>1. <span class="hl">Alle</span> denken, Grammatik ist schwer, <span class="hl">man</span> muss nur üben und dann versteht <span class="hl">jeder</span> etwas.</p>
                 <p>2. <span class="hl">Jemand</span> hat mir gesagt, dass <span class="hl">niemand</span> die Prüfung bestanden hat.</p>

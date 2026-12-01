@@ -667,6 +667,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -725,7 +728,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   <!-- ===== TAB 0: ENTDECKEN (kein Timer, kein Reset) ===== -->
   <section id="sec-0" class="section aktiv">
       <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFaW5lIEx1cGUgZW50ZGVja3QgZGllIGdvbGRlbmUgTWVkYWlsbGUgaW4gZGVyIFdlbGxlIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIyMDAiIGZpbGw9IiNFRUVERkUiLz48ZyBmaWxsPSIjRUVFREZFIiBvcGFjaXR5PSIwLjUiPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjYwIiByPSIzLjUiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSI5MiIgcj0iMyIvPjwvZz48Y2lyY2xlIGN4PSI2NDAiIGN5PSI5NiIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI3Ii8+PGNpcmNsZSBjeD0iNjQwIiBjeT0iOTYiIHI9IjI4IiBmaWxsPSIjQUZBOUVDIiBvcGFjaXR5PSIwLjM1Ii8+PGxpbmUgeDE9IjY2NiIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE1MCIgc3Ryb2tlPSIjMjYyMTVDIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjYzMiIgY3k9Ijk0IiByPSIxNCIgZmlsbD0iI2YzYzQ2YSIvPjxjaXJjbGUgY3g9IjYzMiIgY3k9Ijk0IiByPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjYyMTVDIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTAsMTUwIEMyMDAsMTM0IDQyMCwxNjYgNjQwLDE1MCBDODYwLDEzNCAxMDQwLDE2NiAxMjAwLDE1MCBWMjAwIEgwIFoiIGZpbGw9IiMzQzM0ODkiLz48cGF0aCBkPSJNMCwxODAgQzI0MCwxNjYgNDgwLDE5MiA3MjAsMTc4IEM5NDAsMTY2IDEwOTAsMTg4IDEyMDAsMTc4IFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPjwvc3ZnPg==" alt="Eine Lupe entdeckt die goldene Medaille in der Welle">
-    <div class="entdeck-intro">
+    <div class="entdeck-intro fb-entdeck-sticky">
         <p>Lies die Sätze. Welche Wörter stehen anstelle von <em>der/die/das</em>?</p>
         <p><span class="hl">Welcher</span> Pullover gefällt dir?</p>
         <p><span class="hl">Dieser</span> Pullover hier gefällt mir nicht.</p>

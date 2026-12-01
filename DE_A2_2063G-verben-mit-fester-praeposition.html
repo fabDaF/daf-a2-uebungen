@@ -634,6 +634,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .container { overflow: hidden; overflow: clip; }
 .wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
 @media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+/* FB-ENTDECK-STICKY — die Beispielsaetze im Entdecken-Teil bleiben beim Scrollen
+   oben stehen, die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+.fb-entdeck-sticky { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -686,7 +689,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
         <div class="sec-inner">
             <h2>🔍 Entdecken</h2>
 
-            <div class="entdeck-intro">
+            <div class="entdeck-intro fb-entdeck-sticky">
                 <p>1. Ich <span class="hl">warte auf</span> den Bus.</p>
                 <p>2. Lisa <span class="hl">denkt an</span> ihren Urlaub.</p>
                 <p>3. Wir <span class="hl">lachen über</span> den Witz.</p>
